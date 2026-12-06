@@ -1,0 +1,5 @@
+id_material,nombre,unidad,stock_actual,stock_minimo
+MP-001,Lámina de acero,kg,450,0
+MP-002,Material MP-002,pzas,12000,0
+MP-003,Pintura RAL 7035,L,80,100
+MP-004,Material MP-004,m,300,0
