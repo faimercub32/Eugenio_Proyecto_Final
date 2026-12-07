@@ -70,3 +70,10 @@ py -3 -m venv .venv
 ```
 
 La suite usa directorios temporales y cubre el flujo integrado, los rechazos de inventario y calidad, el cambio de cuello de botella, la importación, la recuperación de escrituras y el rechazo de sesiones que intentan guardar datos desactualizados.
+
+## Entrega final del Parcial 3
+
+- [Documentación del Equipo 3](https://docs.google.com/document/d/1EzzTs2cdTVFUEevmmj6_e50ObnPL8K-_9TPF9bu3VOk/edit) con el modelo de datos, las reglas de negocio y la evidencia del encargado de pruebas.
+- [Sección 2.8](https://docs.google.com/document/d/1EzzTs2cdTVFUEevmmj6_e50ObnPL8K-_9TPF9bu3VOk/edit#heading=h.z2cjkb1lihbu) con los tres fragmentos de código editables.
+- [Anexo A](https://docs.google.com/document/d/1EzzTs2cdTVFUEevmmj6_e50ObnPL8K-_9TPF9bu3VOk/edit#heading=h.qfqguscdye9j) con los extractos de prompts y la declaración de originalidad confirmada.
+- Verificación de cierre del código el 7 de diciembre de 2026 con `python -m pytest -q`. Pasaron los 14 casos.
